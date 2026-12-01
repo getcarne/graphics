@@ -94,9 +94,10 @@ carne test
 
 Fixtures live in `tests/fixtures/` (a small PSD, AEP and AI).
 The native addon builds with `carne build` (also run by CI via the
-shared `test-pkg` workflow); Nim deps (`carne`, `image`,
-`opengraphics`) resolve from the clue registry or `clue develop`
-checkouts.
+shared `test-pkg` workflow). `image` resolves from the clue registry,
+`opengraphics` floats on `nimbase/opengraphics` main via a git URL in
+`graphics.nimble` until its first registry publish; `carne` itself and
+any other checkout-only dep come from `clue develop` links.
 
 ## License
 
