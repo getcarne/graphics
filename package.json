@@ -1,0 +1,12 @@
+{
+  "name": "graphics",
+  "version": "0.1.0",
+  "description": "Image and graphics file formats for carne (raster codecs, PSD, AI, AEP, SVG)",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {
+    "build": "carne build",
+    "test": "carne test"
+  },
+  "keywords": ["carne", "image", "graphics", "psd", "ai", "svg"]
+}
