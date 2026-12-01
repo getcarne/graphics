@@ -1,6 +1,8 @@
 <p align="center">
-  <strong>graphics</strong>, image and graphics file formats for <a href="https://github.com/getcarne/carne">Carne</a> packages<br>
-  Raster codecs (PNG, JPEG, WebP, BMP, TIFF, TGA, PNM, QOI, GIF, ICO, …) plus PSD, AI, AEP and SVG — one hybrid package (Nim addon + JS wrapper).
+  <img src="https://github.com/getcarne/carne/blob/main/.github/carne_logo.png" alt="Carne Logo" width="140px" height="140px"><br>
+  image and graphics file formats for <a href="https://github.com/getcarne/carne">Carne</a> packages<br>
+  Raster codecs (PNG, JPEG, WebP, BMP, TIFF, TGA, PNM, QOI, GIF, ICO) plus<br>
+  PSD, AI, AEP and SVG: one hybrid package (Nim addon + JS wrapper)
 </p>
 
 <p align="center">
